@@ -1,244 +1,244 @@
-# Portale del Lusso
+# Luxury Portal
 
-Un portale e-commerce per prodotti di lusso costruito con Django (backend) e React (frontend), con un design elegante e raffinato.
+A luxury e-commerce portal built with Django (backend) and React (frontend), featuring an elegant and refined design.
 
-## 🎨 Design Caratteristiche
+## 🎨 Design Features
 
 ### Design Concept: "Refined Luxury"
-Il design segue una filosofia di **lusso accessibile** - elegante e sofisticato ma mai intimidatorio o pacchiano.
+The design follows a philosophy of **accessible luxury** — elegant and sophisticated, yet never intimidating or ostentatious.
 
-### Palette Colori
-- **Neutri Eleganti**: Nero (#1a1a1a), Grigio scuro, Bianco, Crema
-- **Accenti Preziosi**: Oro champagne (#c9a961), Beige dorato
-- **Contrasti Sottili**: Ombre delicate, transizioni fluide
+### Color Palette
+- **Elegant Neutrals**: Black (#1a1a1a), Dark grey, White, Cream
+- **Precious Accents**: Champagne gold (#c9a961), Golden beige
+- **Subtle Contrasts**: Delicate shadows, fluid transitions
 
 ### Typography
-- **Display Font**: Cormorant Garamond (serif) - per titoli ed elementi distintivi
-- **Body Font**: Montserrat (sans-serif) - per testo e UI
-- **Caratteristiche**: Spaziatura generosa, pesi variabili, letterspacing raffinato
+- **Display Font**: Cormorant Garamond (serif) — for headings and distinctive elements
+- **Body Font**: Montserrat (sans-serif) — for text and UI
+- **Characteristics**: Generous spacing, variable weights, refined letterspacing
 
-### Animazioni e Interazioni
-- **Filosofia**: Sottili, fluide, mai eccessive
-- **Transizioni**: Cubic-bezier personalizzate per movimento naturale
-- **Hover States**: Transform leggere, cambio colore graduale
-- **Loading**: Spinner eleganti con anelli multipli
-- **Scroll**: Reveal progressivi con stagger delay
+### Animations & Interactions
+- **Philosophy**: Subtle, fluid, never excessive
+- **Transitions**: Custom cubic-bezier curves for natural movement
+- **Hover States**: Light transforms, gradual color changes
+- **Loading**: Elegant spinners with multiple rings
+- **Scroll**: Progressive reveal with stagger delay
 
-### Layout e Spacing
-- **White Space**: Generoso utilizzo di spazio negativo
-- **Grid System**: Responsive con breakpoint pensati
-- **Padding/Margin**: Sistema coerente (20px, 40px, 60px, 100px)
-- **Container**: Max-width 1400px per ampio respiro
+### Layout & Spacing
+- **White Space**: Generous use of negative space
+- **Grid System**: Responsive with thoughtful breakpoints
+- **Padding/Margin**: Consistent system (20px, 40px, 60px, 100px)
+- **Container**: Max-width 1400px for a spacious feel
 
-### Elementi Distintivi
-- ✨ **Navbar sticky** con blur backdrop
-- ✨ **Product cards** con hover fluidi e reveal progressivi
-- ✨ **Hero section** con gradient animato
-- ✨ **Footer** dark con sezioni organizzate
-- ✨ **Filtri laterali** con animazioni personalizzate
-- ✨ **Gallery prodotto** con thumbnails interattive
-- ✨ **Carrello** con animazioni per ogni item
+### Distinctive Elements
+- ✨ **Sticky navbar** with blur backdrop
+- ✨ **Product cards** with fluid hover and progressive reveal
+- ✨ **Hero section** with animated gradient
+- ✨ **Dark footer** with organised sections
+- ✨ **Sidebar filters** with custom animations
+- ✨ **Product gallery** with interactive thumbnails
+- ✨ **Cart** with per-item animations
 
-## Caratteristiche Funzionali
+## Functional Features
 
 ### Backend (Django)
-- API REST con Django REST Framework
-- Gestione prodotti, categorie e brand
-- Sistema di autenticazione utenti
-- Carrello e gestione ordini
-- Sistema di recensioni
-- Wishlist per utenti registrati
-- Admin panel completo
+- REST API with Django REST Framework
+- Product, category and brand management
+- User authentication system
+- Cart and order management
+- Review system
+- Wishlist for registered users
+- Full admin panel
 
 ### Frontend (React)
-- Interfaccia moderna e responsive
-- Navigazione con React Router
-- Gestione stato con Context API
-- Carrello dinamico
-- Sistema di autenticazione
-- Ricerca e filtri prodotti
+- Modern, responsive interface
+- Navigation with React Router
+- State management with Context API
+- Dynamic cart
+- Authentication system
+- Product search and filters
 
-## Struttura del Progetto
+## Project Structure
 
 ```
 luxury-portal/
 ├── backend/          # Django Backend
-│   ├── luxury_portal/    # Configurazione principale
-│   ├── products/         # App prodotti
-│   ├── users/            # App utenti
-│   └── orders/           # App ordini e carrello
+│   ├── luxury_portal/    # Main configuration
+│   ├── products/         # Products app
+│   ├── users/            # Users app
+│   └── orders/           # Orders & cart app
 └── frontend/         # React Frontend
     ├── public/
     └── src/
-        ├── components/   # Componenti React (Navbar, Footer, Loading, ProductCard)
-        ├── pages/        # Pagine (Home, Products, ProductDetail, Cart)
+        ├── components/   # React components (Navbar, Footer, Loading, ProductCard)
+        ├── pages/        # Pages (Home, Products, ProductDetail, Cart)
         ├── context/      # Context providers (Auth, Cart)
         ├── services/     # API services
-        └── *.css         # CSS modulari per ogni componente/pagina
+        └── *.css         # Modular CSS per component/page
 ```
 
-## Installazione e Avvio
+## Installation & Setup
 
 ### Backend
 
-1. Naviga nella cartella backend:
+1. Navigate to the backend folder:
 ```bash
 cd backend
 ```
 
-2. Crea un ambiente virtuale Python:
+2. Create a Python virtual environment:
 ```bash
 python -m venv venv
 source venv/bin/activate  # Linux/Mac
-# oppure
+# or
 venv\Scripts\activate  # Windows
 ```
 
-3. Installa le dipendenze:
+3. Install dependencies:
 ```bash
 pip install -r requirements.txt
 ```
 
-4. Esegui le migrazioni:
+4. Run migrations:
 ```bash
 python manage.py makemigrations
 python manage.py migrate
 ```
 
-5. Crea un superuser per l'admin:
+5. Create a superuser for the admin panel:
 ```bash
 python manage.py createsuperuser
 ```
 
-6. Popola il database con dati di esempio:
+6. Populate the database with sample data:
 ```bash
 python manage.py populate_db
 
-# Per resettare e ripopolare da zero:
+# To reset and repopulate from scratch:
 python manage.py populate_db --clear
 ```
 
-7. Avvia il server di sviluppo:
+7. Start the development server:
 ```bash
 python manage.py runserver
 ```
 
-Il backend sarà disponibile su `http://localhost:8000`
+The backend will be available at `http://localhost:8000`
 Admin panel: `http://localhost:8000/admin`
 
 ### Frontend
 
-1. Naviga nella cartella frontend:
+1. Navigate to the frontend folder:
 ```bash
 cd frontend
 ```
 
-2. Installa le dipendenze:
+2. Install dependencies:
 ```bash
 npm install
 ```
 
-3. Avvia l'applicazione React:
+3. Start the React application:
 ```bash
 npm start
 ```
 
-Il frontend sarà disponibile su `http://localhost:3000`
+The frontend will be available at `http://localhost:3000`
 
-## 🎯 Design Responsivo
+## 🎯 Responsive Design
 
-Il design si adatta perfettamente a tutti i dispositivi:
+The design adapts seamlessly to all devices:
 
-- **Desktop (>1200px)**: Layout completo con sidebar, grid 4 colonne
-- **Tablet (768px-1200px)**: Grid 2-3 colonne, navbar condensata
-- **Mobile (<768px)**: Layout verticale, menu mobile, touch-friendly
+- **Desktop (>1200px)**: Full layout with sidebar, 4-column grid
+- **Tablet (768px-1200px)**: 2–3 column grid, condensed navbar
+- **Mobile (<768px)**: Vertical layout, mobile menu, touch-friendly
 
 ### Breakpoints
 ```css
 1200px: Desktop large
-1024px: Desktop standard  
+1024px: Desktop standard
 768px: Tablet
 480px: Mobile large
 320px: Mobile small
 ```
 
-## 📦 File CSS Struttura
+## 📦 CSS File Structure
 
-- `App.css`: Stili base, navbar, product cards, utilities globali
+- `App.css`: Base styles, navbar, product cards, global utilities
 - `Home.css`: Hero section, categories grid, newsletter
-- `Products.css`: Filtri laterali, layout prodotti
-- `ProductDetail.css`: Gallery, info prodotto, recensioni
-- `Cart.css`: Layout carrello, summary
-- `Footer.css`: Footer completo con social e links
-- `Loading.css`: Componente loading animato
+- `Products.css`: Sidebar filters, product layout
+- `ProductDetail.css`: Gallery, product info, reviews
+- `Cart.css`: Cart layout, order summary
+- `Footer.css`: Full footer with social links and sections
+- `Loading.css`: Animated loading component
 - `utilities.css`: Helper classes, animations, accessibility
 
-## API Endpoints Principali
+## Main API Endpoints
 
-### Prodotti
-- `GET /api/products/` - Lista prodotti
-- `GET /api/products/{slug}/` - Dettaglio prodotto
-- `GET /api/products/featured/` - Prodotti in evidenza
-- `GET /api/products/new_arrivals/` - Nuovi arrivi
-- `GET /api/products/categories/` - Lista categorie
-- `GET /api/products/brands/` - Lista brand
+### Products
+- `GET /api/products/` - Product list
+- `GET /api/products/{slug}/` - Product detail
+- `GET /api/products/featured/` - Featured products
+- `GET /api/products/new_arrivals/` - New arrivals
+- `GET /api/products/categories/` - Category list
+- `GET /api/products/brands/` - Brand list
 
-### Utenti
-- `POST /api/users/register/` - Registrazione
+### Users
+- `POST /api/users/register/` - Registration
 - `POST /api/users/login/` - Login
 - `POST /api/users/logout/` - Logout
-- `GET /api/users/current/` - Utente corrente
+- `GET /api/users/current/` - Current user
 - `GET /api/users/wishlist/` - Wishlist
 
-### Ordini
-- `GET /api/orders/cart/current/` - Carrello corrente
-- `POST /api/orders/cart/add_item/` - Aggiungi al carrello
-- `POST /api/orders/cart/update_item/` - Aggiorna quantità
-- `POST /api/orders/cart/remove_item/` - Rimuovi dal carrello
-- `GET /api/orders/orders/` - Lista ordini
-- `POST /api/orders/orders/` - Crea ordine
+### Orders
+- `GET /api/orders/cart/current/` - Current cart
+- `POST /api/orders/cart/add_item/` - Add to cart
+- `POST /api/orders/cart/update_item/` - Update quantity
+- `POST /api/orders/cart/remove_item/` - Remove from cart
+- `GET /api/orders/orders/` - Order list
+- `POST /api/orders/orders/` - Create order
 
-## 🚀 Prossimi Miglioramenti
+## 🚀 Upcoming Improvements
 
-1. **Pagine Login/Registrazione** con design raffinato
-2. **Checkout Flow** multi-step elegante
-3. **Pagina Profilo** utente con dashboard
-4. **Sistema Wishlist** completo
-5. **Ricerca Avanzata** con filtri dinamici
-6. **Integrazione Pagamenti** (Stripe/PayPal)
-7. **Sistema Review** con upload foto
-8. **Email Templates** branded
-9. **Performance Optimization** (lazy loading, code splitting)
-10. **SEO** e meta tags
+1. **Login/Registration pages** with refined design
+2. **Multi-step checkout flow**
+3. **User profile page** with dashboard
+4. **Full wishlist system**
+5. **Advanced search** with dynamic filters
+6. **Payment integration** (Stripe/PayPal)
+7. **Review system** with photo upload
+8. **Branded email templates**
+9. **Performance optimisation** (lazy loading, code splitting)
+10. **SEO** and meta tags
 
-## 📱 Accessibilità
+## 📱 Accessibility
 
-- ✅ Focus states visibili
+- ✅ Visible focus states
 - ✅ Keyboard navigation
 - ✅ ARIA labels
 - ✅ Screen reader support
 - ✅ Reduced motion support
 - ✅ Color contrast WCAG AA
 
-## 🎭 Filosofia Design
+## 🎭 Design Philosophy
 
-> "Il vero lusso non urla, sussurra. Il design deve invitare, non intimidire."
+> "True luxury doesn't shout, it whispers. Design should invite, not intimidate."
 
-Questo portale incarna l'eleganza discreta del lusso contemporaneo:
-- Spazio bianco generoso
-- Transizioni fluide e naturali
-- Typography raffinata ma leggibile
-- Colori sofisticati mai pacchiani
-- Interazioni piacevoli mai eccessive
+This portal embodies the understated elegance of contemporary luxury:
+- Generous white space
+- Fluid, natural transitions
+- Refined yet readable typography
+- Sophisticated colours, never garish
+- Pleasant interactions, never excessive
 
-## Note Tecniche
+## Technical Notes
 
-- Database: SQLite per sviluppo (PostgreSQL consigliato per produzione)
-- Immagini: Caricate via admin panel
-- CORS: Configurato per frontend React
+- Database: SQLite for development (PostgreSQL recommended for production)
+- Images: Uploaded via the admin panel
+- CORS: Configured for the React frontend
 - Responsive: Mobile-first approach
 - Fonts: Google Fonts (Cormorant Garamond, Montserrat)
 
-## Licenza
+## License
 
-Questo è un progetto dimostrativo.
+This is a demonstration project.
